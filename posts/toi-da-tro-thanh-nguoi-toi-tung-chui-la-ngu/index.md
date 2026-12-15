@@ -1,7 +1,7 @@
 ---
-title: "Tôi đã trở thành người tôi từng chửi là ngu"
+title: "Chiếc cúc áo cũ"
 date: 2026-11-12
-updated: 2026-11-14
+updated: 2026-12-15
 ---
 
 ## 1. 
